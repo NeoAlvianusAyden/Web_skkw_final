@@ -1,0 +1,93 @@
+{
+  "akses_tanpa_login": {
+    "url": "http://127.0.0.1:8000/login"
+  },
+  "login_page": {
+    "url": "http://127.0.0.1:8000/login"
+  },
+  "login_gagal": {
+    "url": "http://127.0.0.1:8000/login",
+    "err": "These credentials do not match our records."
+  },
+  "login_kosong": {
+    "url": "http://127.0.0.1:8000/login",
+    "validationMessage": "Please fill out this field."
+  },
+  "login_masyarakat": {
+    "url": "http://127.0.0.1:8000/login",
+    "status": "SKKW\nKec. Ngemplak, Boyolali\nSELAMAT DATANG\nDI SISTEM KEAMANAN & KESELAMATAN WILAYAH\n\nPantau kejadian, laporan masyarakat, dan peringatan dini di wilayah Kecamatan Ngemplak, Kabupaten Boyolali dalam s"
+  },
+  "register_nonaktif": {
+    "status": 404
+  },
+  "lupa_password": {
+    "url": "http://127.0.0.1:8000/forgot-password",
+    "text": "Forgot your password? No problem. Just let us know your email address and we will email you a password reset link that will allow you to choose a new one.\nWe have emailed your password reset link.\nEmail\nEMAIL PASSWORD RESET LINK"
+  },
+  "login_berhasil": {
+    "url": "http://127.0.0.1:8000/dashboard",
+    "text": "SKKW\nKec. Ngemplak, Boyolali\nLogin sebagai\nAdmin Kecamatan\nDashboard\nPeta Wilayah\nData Kejadian\nLaporan Masyarakat\nSurvei Kepuasan\nPeta Rawan Banjir\nLogout\nDashboard Keamanan Publik\n\nSistem Keamanan & Keselamatan Wilayah Kecamatan Ngemplak, Kabupaten Boyolali\n\nAdmin Kecamatan Ngemplak\nOperator Utama Kecamatan\nRegional Safety Risk Index\n22\nAMAN\nKriminalitas 21%\nKebakaran 42%\nPengaduan 10%\nKepuasan 79%\nKerawanan Banjir (AHP)\n2\nTinggi\n7\nSedang\n3\nRendah\n\nKelas Tinggi: Gagaksipat, Sawahan\n\nDari data geografis (elevasi & jarak ke sungai), bukan prediksi.\n\nLihat analisis →\nTren Kejadian 14 Hari Terak"
+  },
+  "peta": {
+    "url": "http://127.0.0.1:8000/peta-wilayah",
+    "polys": 27,
+    "markers": 15
+  },
+  "peta_filter": {
+    "url": "http://127.0.0.1:8000/peta-wilayah?jenis=Bencana"
+  },
+  "peta_klik_desa": {
+    "popup": "Ngargorejo\nKasus aktif: 1\nRisk Index: AMAN (skor 20)\nIsu dominan: Bencana\nPenduduk: 3.894 jiwa\nLihat alamat wilayah ini\nLihat di Google Maps\nPetunjuk Arah",
+    "panel": "Lokasi Terpilih\nRT 05, RW 02, Ngargorejo, Desa Ngargorejo, Kecamatan Ngemplak, Boyolali, Jawa Tengah, 57179, Indonesia\nLat: -7.51274, Lon: 110.72258\nLihat di Google Maps\nPetunjuk Arah"
+  },
+  "kejadian": {
+    "text": "SKKW\nKec. Ngemplak, Boyolali\nLogin sebagai\nAdmin Kecamatan\nDashboard\nPeta Wilayah\nData Kejadian\nLaporan Masyarakat\nSurvei Kepuasan\nPeta Rawan Banjir\nLogout\nData Kejadian Keamanan\n\nLog manajemen dan monitoring insiden di Kecamatan Ngemplak, Boyolali\n\nAdmin Kecamatan Ngemplak\nOperator Utama Kecamatan\nTotal Kejadian\n155\nKasus Aktif\n81\nTingkat Penyelesaian\n48%\n\nLaporan masyarakat otomatis tercatat di sini. Daftar diperbarui secara berkala.\n\nKode\tWaktu\tKategori\tLokasi\tStatus\tAksi\n#INC-2026-144\t08/12/"
+  },
+  "kejadian_detail": {
+    "href": "http://127.0.0.1:8000/data-kejadian/144",
+    "text": "SKKW\nKec. Ngemplak, Boyolali\nLogin sebagai\nAdmin Kecamatan\nDashboard\nPeta Wilayah\nData Kejadian\nLaporan Masyarakat\nSurvei Kepuasan\nPeta Rawan Banjir\nLogout\nDetail Kejadian\n\n#INC-2026-144\n\nAdmin Kecamatan Ngemplak\nOperator Utama Kecamatan\n← Kembali ke data kejadian\nBencana — Ngargorejo\nPROSES\nSEDANG\n\nNgargorejo · 08 Des 2026, 15:30 (8 jam dari sekarang)\n\nTidak ada deskripsi.\n\nInformasi Kejadian\nKode\n#INC-2026-144\nKategori\nBencana\nDesa\nNgargorejo\nSumber\nInput Admin\nDitangani oleh\n-\nSelesai pada\n-\n"
+  },
+  "kejadian_selesai": {
+    "text": "SKKW\nKec. Ngemplak, Boyolali\nLogin sebagai\nAdmin Kecamatan\nDashboard\nPeta Wilayah\nData Kejadian\nLaporan Masyarakat\nSurvei Kepuasan\nPeta Rawan Banjir\nLogout\nDetail Kejadian\n\n#INC-2026-144\n\nAdmin Kecamatan Ngemplak\nOperator Utama Kecamatan\nStatus kejadian diperbarui.\n← Kembali ke data kejadian\nBencana — Ngargorejo\nSELESAI\nSEDANG\n\nNgargorejo · 08 Des 2026, 13:38 (6 jam dari sekarang)\n\nTidak ada deskripsi.\n\nInformasi Kejadian\nKode\n#INC-2026-144\nKategori\nBencana\nDesa\nNgargorejo\nSumber\nInput Admin\nDit"
+  },
+  "laporan": {
+    "text": "SKKW\nKec. Ngemplak, Boyolali\nLogin sebagai\nAdmin Kecamatan\nDashboard\nPeta Wilayah\nData Kejadian\nLaporan Masyarakat\nSurvei Kepuasan\nPeta Rawan Banjir\nLogout\nModerasi Laporan Masuk\n\nKelola dan tindak lanjuti laporan dari masyarakat\n\nAdmin Kecamatan Ngemplak\nOperator Utama Kecamatan\nDIPROSES\n11 laporan\nSELESAI\n0 laporan\nLampu Jalan Mati Dekat Kali Pepe Land\nSEDANG\n\nGagaksipat · Andi Wijaya · 4 menit yang lalu\n\nLampu penerangan jalan menuju Kali Pepe Land mati total sejak 3 hari, warga khawatir rawa"
+  },
+  "laporan_detail": {
+    "href": "http://127.0.0.1:8000/laporan-masyarakat/1",
+    "text": "SKKW\nKec. Ngemplak, Boyolali\nLogin sebagai\nAdmin Kecamatan\nDashboard\nPeta Wilayah\nData Kejadian\nLaporan Masyarakat\nSurvei Kepuasan\nPeta Rawan Banjir\nLogout\nDetail Laporan Masyarakat\n\nLP-261208-JAQ8\n\nAdmin Kecamatan Ngemplak\nOperator Utama Kecamatan\n← Kembali ke daftar laporan\nLampu Jalan Mati Dekat Kali Pepe Land\nBelum Diproses\nSEDANG\n\nGagaksipat · 08 Des 2026, 06:34 (4 menit yang lalu)\n\nLampu penerangan jalan menuju Kali Pepe Land mati total sejak 3 hari, warga khawatir rawan kriminalitas malam hari.\n\nFoto Bukti Laporan\nBelum ada foto bukti dari pelapor.\nInformasi Laporan\nKode Lacak\nLP-261208"
+  },
+  "laporan_teruskan": {
+    "url": "http://127.0.0.1:8000/laporan-masyarakat/1",
+    "text": "SKKW\nKec. Ngemplak, Boyolali\nLogin sebagai\nAdmin Kecamatan\nDashboard\nPeta Wilayah\nData Kejadian\nLaporan Masyarakat\nSurvei Kepuasan\nPeta Rawan Banjir\nLogout\nDetail Laporan Masyarakat\n\nLP-261208-JAQ8\n\nAdmin Kecamatan Ngemplak\nOperator Utama Kecamatan\nLaporan diteruskan ke Polsek.\n← Kembali ke daftar laporan\nLampu Jalan Mati Dekat Kali Pepe Land\nDiteruskan\nSEDANG\n\nGagaksipat · 08 Des 2026, 06:34 (4 menit yang lalu)\n\nLampu penerangan jalan menuju Kali Pepe Land mati total sejak 3 hari, warga khawatir rawan kriminalitas malam hari.\n\nFoto Bukti Laporan\nBelum ada foto bukti dari pelapor.\nInformasi La"
+  },
+  "laporan_selesai": {
+    "url": "http://127.0.0.1:8000/laporan-masyarakat/1",
+    "text": "SKKW\nKec. Ngemplak, Boyolali\nLogin sebagai\nAdmin Kecamatan\nDashboard\nPeta Wilayah\nData Kejadian\nLaporan Masyarakat\nSurvei Kepuasan\nPeta Rawan Banjir\nLogout\nDetail Laporan Masyarakat\n\nLP-261208-JAQ8\n\nAdmin Kecamatan Ngemplak\nOperator Utama Kecamatan\nLaporan ditandai selesai.\n← Kembali ke daftar laporan\nLampu Jalan Mati Dekat Kali Pepe Land\nSelesai\nSEDANG\n\nGagaksipat · 08 Des 2026, 06:34 (4 menit yang lalu)\n\nLampu penerangan jalan menuju Kali Pepe Land mati total sejak 3 hari, warga khawatir rawan kriminalitas malam hari.\n\nFoto Bukti Laporan\nBelum ada foto bukti dari pelapor.\nInformasi Laporan\nK"
+  },
+  "survei": {
+    "text": "SKKW\nKec. Ngemplak, Boyolali\nLogin sebagai\nAdmin Kecamatan\nDashboard\nPeta Wilayah\nData Kejadian\nLaporan Masyarakat\nSurvei Kepuasan\nPeta Rawan Banjir\nLogout\nIndeks Kepuasan Masyarakat (IKM)\n\nKecamatan Ngemplak, Kabupaten Boyolali\n\nAdmin Kecamatan Ngemplak\nOperator Utama Kecamatan\nSKOR KUMULATIF\n79.5/100\nBaik\nDISTRIBUSI SENTIMEN\nPositif\n18\nNetral\n13\nNegatif\n9\nDISTRIBUSI RESPONDEN\nKiosk\n13\nMobile\n18\nPhone\n9\nTotal: 40 responden\nKinerja Berdasarkan Aspek\nKeamanan Wilayah\n83.4\nKecepatan Respon\n72.9\nKu"
+  },
+  "kerawanan": {
+    "text": "SKKW\nKec. Ngemplak, Boyolali\nLogin sebagai\nAdmin Kecamatan\nDashboard\nPeta Wilayah\nData Kejadian\nLaporan Masyarakat\nSurvei Kepuasan\nPeta Rawan Banjir\nLogout\nPeta Kerawanan Banjir\n\nDesa mana saja yang secara geografis lebih mudah tergenang banjir di Kecamatan Ngemplak\n\nAdmin Kecamatan Ngemplak\nOperator Utama Kecamatan\nKerawanan Tinggi\n2 desa\nKerawanan Sedang\n7 desa\nKerawanan Rendah\n3 desa\nPeta Kerawanan Banjir per Desa\n\nKlik salah satu desa untuk melihat penjelasannya.\n\nTampilkan sebaran detail\n+\n"
+  },
+  "kerawanan_klik_desa": {
+    "popup": "Sobokerto\nKerawanan Rendah\nJarak rata-rata ke sungai: ± 1.994 m\nKetinggian rata-rata: ± 146 m\nPaling berpengaruh: Jarak ke sungai"
+  },
+  "logout": {
+    "url": "http://127.0.0.1:8000/login"
+  },
+  "role_polsek": {
+    "cats": [
+      "Kriminalitas",
+      "Ketertiban"
+    ],
+    "text": "SKKW\nKec. Ngemplak, Boyolali\nSELAMAT DATANG\nDI SISTEM KEAMANAN & KESELAMATAN WILAYAH\n\nPantau kejadian, laporan masyarakat, dan peringatan dini di wilayah Kecamatan Ngemplak, Kabupaten Boyolali dalam s"
+  },
+  "role_damkar": {
+    "cats": [
+      "Bencana",
+      "Kebakaran"
+    ]
+  }
+}
